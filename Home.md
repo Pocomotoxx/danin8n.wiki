@@ -22,7 +22,8 @@ passwords) live only in n8n, never in this tool.
 2. **[Using the tool](Using-the-Tool)** — templates, Build with AI, customize, data intake.
 3. **[n8n setup, step by step](n8n-Setup)** — import the workflow and create the credentials.
 4. **[Providers](Providers)** — set an LLM key for the AI features (any provider).
-5. **[Troubleshooting](Troubleshooting)** — common problems.
+5. **[AG2 Studio](AG2-Studio)** — design agent teams and export them to app.ag2.ai (free path).
+6. **[Troubleshooting](Troubleshooting)** — common problems.
 
 ## Typical flow
 
